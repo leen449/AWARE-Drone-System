@@ -34,3 +34,9 @@ Gazebo world (248 people) ──► drone camera ──► ROS 2 /aware/camera/i
         ▼                                                        │
   /aware/search_state ──► patrol HOLDS over the person ◄─────────┘ ──► tracking
 ```
+## My contributions
+- Made GPT verification reliable and ~64% cheaper (timeouts, caching, low-detail images)
+- Computed people's ground positions from the drone camera (~0.5 m accuracy in simulation)
+- Added re-detection so tracking recovers when the tracker drifts
+- Connected the dashboard (search, confirm/reject, live location) to the backend
+- Built crowd counting per venue zone for the moving drone
